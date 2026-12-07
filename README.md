@@ -4,6 +4,9 @@ Many men settle into the same routine when it comes to pleasure. Same hand, same
 
 A male stroker is a soft, sleeve-style toy designed to feel more varied and more realistic than your hand alone. It is popular with beginners and experienced users, and it works for solo time as well as for couples who want to try something new together.
 
+<img width="1376" height="768" alt="adultvibes-banner (1)" src="https://github.com/user-attachments/assets/14826657-bc21-4c29-a8d0-d517a75ef2da" />
+
+
 ## It feels different
 
 The inside of a good stroker has textures, ridges and a snug fit that your hand can't copy. This gives you **new sensations** right away, even if you've been doing the same thing for years. Many men say the difference is clear from the first use.
